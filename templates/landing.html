@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Mood Journal</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+
+    </head>
+    
+    <body class="landing">
+        <div class="container">
+            <h1 class="title-box">Mood Journal</h1>
+            <br>
+            <a href="{{ url_for('submit_mood') }}">
+                <button class="start-btn">Start</button>
+            </a>
+        </div>
+
+
+
+
+    </body>
+</html>

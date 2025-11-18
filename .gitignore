@@ -1,0 +1,7 @@
+.env
+*.db
+__pycache__/
+instance/
+venv/
+*.pyc
+.env.local

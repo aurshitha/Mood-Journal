@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block title %}Login or Register{% endblock %}
+
+{% block content %}
+<div class="auth-wrapper">
+  <div class="auth-card">
+    <h2>{{ form_type | capitalize }}</h2>
+
+    <form method="POST">
+      {% if form_type == 'register' %}
+        <input type="text" name="username" value="{{ username }}" placeholder="Create username" required>
+        <input type="text" name="name" placeholder="Enter Name" required>
+        <input type="password" name="password" placeholder="Create password" required>
+        <input type="hidden" name="action" value="register">
+        <button type="submit">Register</button>
+      {% else %}
+        <input type="text" name="username" placeholder="Enter username" required>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <input type="hidden" name="action" value="login">
+        <button type="submit">Login</button>
+      {% endif %}
+    </form>
+
+    {% if error %}
+      <p class="error-msg">{{ error }}</p>
+    {% endif %}
+    {% if message %}
+      <p class="success-msg">{{ message }}</p>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

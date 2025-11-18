@@ -1,0 +1,325 @@
+body {
+    font-family: 'Arial';
+    background-color: #384959;
+    color: white;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    padding-top: 100px;
+    text-align: center;
+}
+
+.title-box {
+    position: relative;
+    display: inline-block;
+    background-color: #fbbc04; /* Cute yellow */
+   
+    font-family: 'Georgia', serif; /* You can replace with a cute font */
+    font-size: 3rem;
+    font-weight: bold;
+    padding: 20px 40px;
+    border-radius: 10px;
+  
+    margin-bottom: 80px;
+    box-shadow: 6px 6px 6px 6px #000000; 
+}
+
+/* Start Button Styling */
+.start-btn {
+    font-family: 'Patrick Hand', cursive;
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    padding: 10px 25px;
+    background: rgb(210, 246, 246);
+    color: #333;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.start-btn:hover {
+    background-color: #20303b;
+    transform: scale(1.05);
+    color: white;
+}
+
+.main-center {
+    background-color: #ffdab9;
+    max-width: 650px;
+    height: 25vh;
+    padding: 28px;
+    margin: 100px auto; /* Centered horizontally */
+    border-radius: 10px;
+
+    /* Replacing soft blur with strong black drop shadow */
+    box-shadow: 6px 6px 6px 6px #000000; /* Clean bold shadow like "Mood Journal" */
+}
+
+
+.heading {
+    font-size: 35px;
+    color: black;
+    text-align: left;
+     font-family: 'Comfortaa', cursive;
+    /* font-family: 'Pacifico', cursive; */
+    margin-bottom: 20px; /* Added bottom margin for better spacing */
+}
+
+.emoji-selection {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center; /* Centers the emoji buttons */
+}
+
+.emoji-selection button {
+    font-size: 40px;
+    margin: 10px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    /*background-color: rgb(255, 255, 255);
+    border-radius: 50%;  Makes the button round */
+    padding: 15px; /* Ensures enough space around the emoji */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle box shadow for button */
+    transition: all 0.3s ease; /* Smooth transition for hover effects */
+}
+
+.emoji-selection button:hover {
+    transform: scale(1.1); /* Enlarges the button slightly */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15); /* Larger shadow on hover */
+    background-color: #251414; /* Subtle background change on hover */
+    border-radius: 50%;
+}
+
+
+
+
+
+
+/*.datetime {
+    
+    font-size: 25px;
+    color: #000000; 
+    margin-bottom: 10px;
+    text-align: center;
+    font-weight: 500;
+
+    background-color: #e5a872;
+    max-width: 150px;
+    height: 10vh;
+    padding: 20px;
+    margin: 120px auto; /* Centered horizontally 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); More prominent shadow 
+    border-radius: 10px; Optional, rounded corners */
+
+.datetime {
+        font-size: 18px;
+        color: black;
+        margin: 110px;
+        margin-bottom: 20px;
+        text-align: center;
+        font-weight: 600;
+        background-color: #ffc93c; /* match the yellow tone if needed */
+        display: inline-block;
+        padding: 10px 20px;
+        border-radius: 6px;
+        box-shadow: 6px 6px 0px #000000; /* the strong black shadow like your image */
+    }
+
+
+
+#textInputContainer {
+   /*  background-color: #d298d4; Same light peach background */
+    border-radius: 12px;
+  /*  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); */
+    padding: 20px;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+    max-width: 680px;
+    height: 35vh;
+}
+
+#textInputContainer label {
+    font-weight: 600;
+    font-size: 17px;
+    display: block;
+    margin-bottom: 10px;
+    text-align: left;
+    letter-spacing: 1.5px;
+    font-family: 'Comfortaa', cursive;
+}
+
+#textInputContainer textarea {
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    padding: 10px;
+    resize: vertical;
+    font-size: 14px;
+    font-family: inherit;
+    background-color: #fff;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+#textInputContainer button[type="submit"] {
+    margin-top: 15px;
+    background-color: #308c0c;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16.5px;
+    font-family: 'Comfortaa', cursive;
+    letter-spacing: 1.5px;
+    cursor: pointer;
+    color: rgb(255, 255, 255);
+    transition: background-color 0.2s ease;
+    border: 1px solid rgb(255, 255, 255);
+}
+
+#textInputContainer button[type="submit"]:hover {
+    background-color: #083406;
+    color: white;
+    border: 1px solid white;
+}
+
+
+
+/* Navbar styling */
+.navbar {
+    background-color: rgb(53, 52, 52);
+    /* #d3cbb8 */
+    padding: 1em 2em;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: right;
+    gap: 2em;
+    margin: 0;
+    padding: 5px;
+
+}
+
+.navbar a{
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    padding: 8px 16px;
+    transition: background 0.3s, color 0.3s;
+    border-radius: 6px;
+    font-size: 18px;
+    font-family: 'Comfortaa', cursive;
+
+}
+
+.navbar a:hover {
+    background-color: #384959;
+    color: #f1f1f1;
+}
+
+/* Login & register styling */
+/* Scoped styles for auth.html */
+/* ---------- Scoped auth styles ---------- */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 92vh;
+  background: linear-gradient(145deg, #3c3b3f, #605c3c);
+  /* #b55f5f, #4e2347 */
+}
+
+.auth-card {
+  background: #dee09b;
+  padding: 2.5rem 2.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 420px;
+  animation: fadeInUp 0.6s ease-in-out;
+  text-align: center;
+}
+
+.auth-card h2 {
+  font-family: 'Quicksand', sans-serif;
+  font-size: 2rem;
+  color: #06031d;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.auth-card form input[type="text"],
+.auth-card form input[type="password"] {
+  width: 350px;
+  padding: 1rem 1rem;
+  margin: 0.5rem -0.9rem;
+  border: 2px solid #f0f0f0;
+  border-radius: 12px;
+  background: #efeff1;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  font-family: 'Comfortaa', cursive;
+}
+
+.auth-card form input:focus {
+  border-color: #a29bfe;
+  box-shadow: 0 0 6px rgba(162, 155, 254, 0.3);
+  outline: none;
+  background: #fff;
+}
+
+.auth-card button[type="submit"] {
+  margin-top: 1rem;
+  width: 150px;
+  padding: 0.9rem;
+  background: linear-gradient(to right, #c94b4b, #4b134f);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(130, 130, 255, 0.3);
+}
+
+.auth-card button:hover {
+  background: linear-gradient(to right, #ffd89b, #19547b);
+  transform: translateY(-2px);
+  color: black;
+}
+
+.auth-card .error-msg {
+  color: #d63031;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+.auth-card .success-msg {
+  color: #00b894;
+  font-size: 0.95rem;
+  margin-top: 1rem;
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

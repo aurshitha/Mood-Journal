@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+
+{% block title %}Mood Questions{% endblock %}
+
+{% block content %}
+<div class="main-center">
+    <h2 class="heading">🧠 Let’s dive deeper into how you’re feeling</h2>
+
+    {% if questions %}
+      <form method="POST" action="{{ url_for('submit_answers') }}">
+        {% for question in questions %}
+          <p><strong>{{ question }}</strong></p>
+          <textarea name="{{ question }}" rows="4" cols="80" required></textarea><br><br>
+        {% endfor %}
+        <button type="submit">Submit Answers</button>
+      </form>
+    {% else %}
+      <p>No questions available.</p>
+    {% endif %}
+
+</div>
+{% endblock %}

@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+
+{% block title %}Submit Mood{% endblock %}
+
+{% block content %}
+<!-- Date-Time Display 😊-->
+<div class="datetime" id="datetime"></div>
+
+<div class="main-center">
+    <h2 class="heading">🌟 How do you feel today? ✨</h2>
+    <form id="moodForm" action="{{ url_for('submit_mood') }}" method="POST">
+        <div class="emoji-selection">
+            <button type="button" data-mood="happy" aria-label="Happy">😊</button>
+            <button type="button" data-mood="sad" aria-label="Sad">😢</button>
+            <button type="button" data-mood="angry" aria-label="Angry">😠</button>
+            <button type="button" data-mood="anxious" aria-label="Anxious">😰</button>
+            <button type="button" data-mood="calm" aria-label="Calm">😌</button>
+            <button type="button" data-mood="lonely" aria-label="Lonely">😞</button>
+        </div>
+
+        <input type="hidden" name="mood" id="selectedMood">
+
+        <!-- Text Input Field: Hidden by default -->
+        <div id="textInputContainer" style="display: none; margin-top: 50px;">
+            <label for="moodText">Would you like to share more about how you're feeling?</label><br>
+            <textarea name="moodText" id="moodText" rows="7" style="width: 590px;"></textarea>
+            <br><br>
+            <button type="submit">Submit</button>
+        </div>
+    </form>
+</div>
+
+<script>
+    // Format and display current date and time
+    const now = new Date();
+    const options = { month: 'long', day: 'numeric' };
+    const datePart = now.toLocaleDateString('en-US', options);
+    const timePart = now.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' });
+    document.getElementById('datetime').textContent = `${datePart} - ${timePart}`;
+
+    // Handle emoji click and reveal text input
+    const buttons = document.querySelectorAll('.emoji-selection button');
+    const moodInput = document.getElementById('selectedMood');
+    const textInputContainer = document.getElementById('textInputContainer');
+
+    buttons.forEach(button => {
+        button.addEventListener('click', () => {
+            const mood = button.getAttribute('data-mood');
+            moodInput.value = mood;
+            textInputContainer.style.display = 'block';
+        });
+    });
+</script>
+{% endblock %}
